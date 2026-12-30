@@ -1,0 +1,63 @@
+{
+  "app": "FrameFable",
+  "package": "com.FrameFableMNG.FrameFable",
+  "remoteConfig": "https://api2.blwsmartware.net/N341.json",
+  "products": [
+    {
+      "productId": "ff_pack_1",
+      "type": "consumable",
+      "coins": 50
+    },
+    {
+      "productId": "ff_pack_2",
+      "type": "consumable",
+      "coins": 100
+    },
+    {
+      "productId": "ff_pack_3",
+      "type": "consumable",
+      "coins": 200
+    },
+    {
+      "productId": "ff_pack_4",
+      "type": "consumable",
+      "coins": 350
+    },
+    {
+      "productId": "ff_pack_5",
+      "type": "consumable",
+      "coins": 500
+    },
+    {
+      "productId": "ff_pack_6",
+      "type": "consumable",
+      "coins": 750
+    },
+    {
+      "productId": "ff_pack_7",
+      "type": "consumable",
+      "coins": 1000
+    },
+    {
+      "productId": "ff_pack_8",
+      "type": "consumable",
+      "coins": 1500
+    },
+    {
+      "productId": "ff_pack_9",
+      "type": "consumable",
+      "coins": 2200
+    },
+    {
+      "productId": "ff_pack_10",
+      "type": "consumable",
+      "coins": 3000
+    },
+    {
+      "productId": "ff_confetti",
+      "type": "non-consumable",
+      "title": "Confetti",
+      "enabled": true
+    }
+  ]
+}
